@@ -1,0 +1,61 @@
+body {
+  background: #111;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  flex-direction: column;
+}
+
+.scene {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.character img {
+  width: 120px;
+  animation: shoot 2s ease-in-out infinite;
+}
+
+@keyframes shoot {
+  0%, 60%, 100% { transform: translateX(0); }
+  30% { transform: translateX(10px) scale(1.05); }
+}
+
+.love {
+  position: relative;
+}
+
+.block {
+  position: relative;
+  width: 300px;
+  height: 300px;
+}
+
+.heart {
+  width: 20px;
+  height: 20px;
+  background: url("heart.png") no-repeat center;
+  background-size: contain;
+  position: absolute;
+  animation: pop 1.5s ease-in-out forwards;
+}
+
+p {
+  color: #ff7ecb;
+  font-size: 26px;
+  text-align: center;
+  margin-top: 20px;
+  font-weight: 600;
+  text-shadow: 0 0 10px #ff4fae, 0 0 20px #ff4fae;
+}
+
+@keyframes pop {
+  0% { transform: scale(0); opacity: 0; }
+  50% { transform: scale(1.2); opacity: 1; }
+  100% { transform: scale(1); }
+}
